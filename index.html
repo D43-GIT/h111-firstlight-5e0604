@@ -1,269 +1,197 @@
 <!doctype html>
-<html lang="en-AU" data-brand="aurian" data-k-audience="client">
+<html lang="en-AU" data-brand="aurian" data-k-audience="client" data-skin="off">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F1E9DA">
+<meta name="color-scheme" content="only light">
+<meta name="aurian-kit" content="v1">
 <title>111 Hedges, first light</title>
 <link rel="icon" type="image/png" href="img/aurian-favicon.png">
 <link rel="stylesheet" href="kit.css">
-<style>
-.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 4px}
-.top .upd{font-size:16px;color:var(--k-muted)}
-.eyebrow{font-size:16px;font-weight:600;color:var(--k-accent-text);margin-bottom:10px}
-.sub{font-size:18px;color:var(--k-muted);margin-top:8px;max-width:60ch}
-.k-sec h2{margin-bottom:6px}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,340px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 14px;scrollbar-width:thin}
-@media(min-width:900px){.strip.grid4{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible}}
-.strip>*{scroll-snap-align:start}
-figure{margin:0}
-.card{border-radius:20px;overflow:hidden;background:var(--k-e2);border:1px solid var(--k-line);box-shadow:var(--k-shadow)}
-.card img,.card video{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--k-e4)}
-.card .t{padding:12px 16px 16px;font-size:17px;line-height:1.4}
-.card .t b{display:block;font-weight:600}
-.card .t span{color:var(--k-muted);font-size:16px}
-.num{display:inline-block;min-width:26px;color:var(--k-accent-text);font-weight:600}
-.cmp{position:relative;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:pan-x pan-y}
-.cmp .b{position:absolute;inset:0;opacity:0;transition:opacity .35s ease}
-.cmp.show .b{opacity:1}
-.cmp .lab{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(255,250,242,.92);color:#1A1A1A;font-size:16px;font-weight:600}
-.cmp .lab .o{display:none}.cmp.show .lab .o{display:inline}.cmp.show .lab .n{display:none}
-.hint{font-size:16px;color:var(--k-muted);margin-top:4px}
-.two{display:grid;gap:16px;margin-top:18px}
-@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
-.two .card img{aspect-ratio:auto;object-fit:contain}
-.land{display:grid;gap:16px;margin-top:18px}
-@media(min-width:900px){.land{grid-template-columns:2fr 1fr;align-items:start}}
-.land .tall img,.land .tall video{aspect-ratio:9/16;max-height:640px}
-.pane{display:none}.pane.on{display:block}
-.film-line{font-size:18px;margin-top:16px}
-.q{padding:22px;border-radius:22px;margin-top:16px}
-.q h3{font-family:var(--k-head);font-weight:500;font-size:clamp(26px,2vw + 16px,34px);line-height:1.15;margin:4px 0 6px}
-.q p{color:var(--k-muted);font-size:17px}
-.opts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 12px}
-.opt{min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--k-line2);background:var(--k-e2);color:var(--k-fg);font:600 17px/1 var(--k-sans);cursor:pointer}
-.opt.sel{background:var(--k-fg);color:var(--k-e2);border-color:var(--k-fg)}
-textarea{width:100%;min-height:84px;padding:12px 14px;border-radius:14px;border:1px solid var(--k-line2);background:var(--k-e2);color:var(--k-fg);font:400 17px/1.45 var(--k-sans);resize:vertical}
-.send{margin-top:20px;display:grid;justify-items:start;gap:8px}
-.next{padding:24px;border-radius:22px;margin-top:16px;font-size:18px}
-footer{padding:48px 0 calc(64px + env(safe-area-inset-bottom));text-align:center;color:var(--k-muted);font-size:16px}
-footer img{height:28px;width:auto;margin:0 auto 10px;display:block}
-@media (prefers-reduced-motion:reduce){.cmp .b{transition:none}}
 
-/* spacing pass, 7 Dec */
-.k-hero{gap:28px;padding:28px 0 8px}
-.k-hero .k-h1{margin:6px 0 14px}
-.k-hero .k-row{margin-top:24px}
-@media(min-width:900px){.k-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;padding:40px 0 8px}.k-hero .k-h1{font-size:60px;white-space:nowrap}}
-.heropic{margin:0;position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--k-shadow)}
-.heropic img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.heropic figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(255,250,242,.92);color:#1A1A1A;font-size:16px;font-weight:600}
-.k-sec{padding:72px 0 0}
-.eyebrow{margin:0 0 8px}
-.k-sec h2{margin:0 0 8px}
-.sub{margin:0}
-.hint{margin:6px 0 0}
-.land,.two{margin-top:24px}
-.land .tall video{max-height:none;aspect-ratio:9/16}
-.land .cmp img{aspect-ratio:3/2}
-@media(min-width:900px){.land{grid-template-columns:minmax(0,1.5fr) minmax(0,.5625fr);align-items:start}}
-@media(max-width:899px){.land .tall{width:100%;max-width:340px;justify-self:center}}
-.film-line{margin:18px 0 0}
-.strip{padding:18px 2px 14px}
-@media(min-width:900px){
-.strip.scenes{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:18px 0 0}
-.strip.scenes.five{grid-template-columns:repeat(6,minmax(0,1fr))}
-.strip.scenes.five>*{grid-column:span 2}
-.strip.scenes.five>*:nth-child(4){grid-column:2/span 2}
-.hint.swipe{display:none}
-}
-.scenes .cmp .lab{left:8px;bottom:8px;padding:3px 10px}
-.scenes .card img{object-position:center 62%}
-.cmp:focus-visible{outline:3px solid var(--k-accent);outline-offset:-3px}
-footer{padding-top:72px}
-
-/* 111 additions, 7 Dec */
-.ribbon{position:sticky;top:0;z-index:50;text-align:center;padding:8px 14px;background:#1A1A1A;color:#F1E9DA;font:600 15px/1.3 var(--k-sans)}
-.phones-note{text-align:center;margin:26px 0 0}
-@media(min-width:900px){.phones-note{text-align:right}}
-.two.tall .card img{aspect-ratio:4/5;object-fit:cover;object-position:center 60%}
-.three{display:grid;gap:16px;margin-top:24px}
-@media(min-width:760px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.person{position:relative}
-.person .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--k-e4)}.person .pair.one{grid-template-columns:1fr}
-.person img{aspect-ratio:3/5!important;object-fit:cover;object-position:center 25%}.person .pair.one img{aspect-ratio:4/5!important}
-.badge{position:absolute;z-index:2;top:12px;left:12px;padding:5px 12px;border-radius:999px;background:var(--k-accent);color:var(--k-on-accent);font-size:15px;font-weight:700}
-.story{position:relative;padding:22px 22px 20px}
-.story .badge{position:static;display:inline-block;margin-bottom:8px}
-.story .e{font-size:30px;margin:0 0 6px}
-.story b{display:block;font-family:var(--k-head);font-weight:500;font-size:26px;line-height:1.15;margin-bottom:6px}
-.story p{color:var(--k-muted);font-size:17px;margin:0}
-.grid3{display:grid;gap:16px;margin-top:24px}
-@media(min-width:760px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1100px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.grid3 .card img{aspect-ratio:3/2;object-fit:cover}
-.plan img{object-fit:contain!important;background:#fff}
-.h3{font-family:var(--k-head);font-weight:500;font-size:clamp(26px,2vw + 16px,34px);line-height:1.15;margin:48px 0 0}
-.beats{list-style:none;counter-reset:b;padding:0;margin:18px 0 0;display:grid;gap:10px}
-@media(min-width:760px){.beats{grid-template-columns:1fr 1fr;column-gap:24px}}
-.beats li{counter-increment:b;display:grid;grid-template-columns:34px 1fr;padding:14px 16px;border-radius:16px;background:var(--k-e2);border:1px solid var(--k-line)}
-.beats li::before{content:counter(b,decimal-leading-zero);grid-row:span 2;color:var(--k-accent-text);font-weight:700}
-.beats b{font-weight:600;font-size:17px}.beats span{color:var(--k-muted);font-size:16px}
-.need{list-style:none;padding:0;margin:12px 0 14px;display:grid;gap:8px;font-size:17px}
-.soon{margin-top:24px}
-.team{border-top:1px dashed var(--k-line2);margin-top:72px}
-@media(min-width:1100px){.grid3.five{grid-template-columns:repeat(6,minmax(0,1fr))}.grid3.five>*{grid-column:span 2}.grid3.five>*:nth-child(4){grid-column:2/span 2}}
-@media(min-width:760px) and (max-width:1099px){.grid3.five>*:last-child{grid-column:1/-1}}
-.h3 em{font-style:normal;color:var(--k-accent-text)}
-.story .badge{position:absolute;top:18px;right:18px;margin:0}
-.k-h1 em{white-space:nowrap}
-</style>
+<link rel="stylesheet" href="aurian-kit.css?v=1b">
+<style>@media (min-width:900px){#building .pair{grid-template-columns:1fr 1fr!important;max-width:none;width:100%}#building .card.tallc{min-width:0;max-width:none;width:100%}#building .card.tallc img{width:100%}}</style>
 </head>
 <body>
+
 <div class="k-progress" aria-hidden="true"></div>
-<div class="ribbon">Draft for Brandon and Jürgen · not sent to Suzie</div>
 <div class="k-wrap">
 
 <header class="top">
   <img class="k-logo" src="img/aurian-logo-black.png" alt="Aurian Haus">
-  <span class="upd">Mon 7 Dec</span>
+  <nav class="ah-nav" aria-label="Sections"><a href="#couple">Couple</a><a href="#rooms">The home</a><a href="#athome">At home</a><a href="#films">Films</a><a href="#answers">Questions</a></nav>
 </header>
 
 <section class="k-hero" id="top">
   <div>
     <p class="eyebrow k-rise">For Kollosche · 111 Hedges Avenue, Mermaid Beach</p>
-    <h1 class="k-h1 k-rise" style="transition-delay:120ms">111 Hedges, <em>first light.</em></h1>
-    <p class="k-lead k-rise" style="transition-delay:240ms">One sunrise morning on the sand. Here is what your film, 4 reels and postcards are made from. Have a look, then answer 5 quick questions.</p>
+    <h1 class="k-h1 k-rise" style="transition-delay:120ms">111 Hedges,<br><em>first light.</em></h1>
+    <p class="k-lead k-rise" style="transition-delay:240ms">Your 90 second film, four reels and postcards all start here. Pick the couple, check the home, then answer 6 quick questions.</p>
     <div class="k-row k-rise" style="transition-delay:360ms">
-      <a class="k-btn k-btn-main" href="#answers">Answer 5 questions</a>
-      <a class="k-btn k-btn-ghost" href="#building">Have a look first</a>
+      <a class="k-btn k-btn-main" href="#couple">Pick the couple</a>
+      <a class="k-btn k-btn-ghost" href="#answers">Go to the questions</a>
     </div>
   </div>
-  <div class="k-phones" aria-label="Three pictures from the film">
-    <div class="k-phone"><img src="img/phone-living-a0565210.jpg" alt="The living room in sunrise light"></div>
-    <div class="k-phone"><img src="img/phone-beach-4ca605f0.jpg" alt="111 Hedges from the sand at sunrise" fetchpriority="high"></div>
-    <div class="k-phone"><img src="img/phone-pool-1d7dfde2.jpg" alt="The pool and terrace looking to the sea"></div>
+  <div class="k-phones" aria-label="Three pictures from the films">
+    <div class="k-phone"><img src="img/phone-1.jpg" alt="111 Hedges from the street"></div>
+    <div class="k-phone"><img src="img/phone-2.jpg" alt="111 Hedges from the beach at sunrise" fetchpriority="high"></div>
+    <div class="k-phone"><img src="img/phone-3.jpg" alt="The pool on the sand at sunrise"></div>
   </div>
 </section>
-<p class="hint phones-note">The living room and pool are in the phones above. Tap a phone to bring it forward.</p>
+
+<section class="k-sec" id="couple">
+  <p class="eyebrow">1 · The couple</p>
+  <h2 class="k-h2">Pick the couple <em>who live here.</em></h2>
+  <p class="sub">Three directions for the buyer we show. Our pick is first. Once you choose, we keep the same two faces in every film, reel and postcard.</p>
+  <p class="hint swipe">Swipe sideways to see all three.</p>
+  <div class="strip g3 cpl">
+<figure class="card couple"><span class="k-badge pickb">Our pick</span><div class="cpair"><img src="img/couple-A.jpg" alt="Couple A, quiet luxury, close up" loading="lazy"><img src="img/couple-A-full.jpg" alt="Couple A, full length" loading="lazy"></div><figcaption class="t"><b>A · Quiet luxury</b><span>Early 50s. Soft knits and cream linen. Understated and editorial, it suits the architecture and the mature buyer from our call.</span></figcaption></figure>
+<figure class="card couple"><div class="cpair"><img src="img/couple-B.jpg" alt="Couple B, coastal and relaxed, close up" loading="lazy"><img src="img/couple-B-full.jpg" alt="Couple B, full length" loading="lazy"></div><figcaption class="t"><b>B · Coastal and relaxed</b><span>Mid 40s. White tee, linen, sandals. Beach every morning.</span></figcaption></figure>
+<figure class="card couple"><div class="cpair"><img src="img/couple-C.jpg" alt="Couple C, established and elegant, close up" loading="lazy"><img src="img/couple-C-full.jpg" alt="Couple C, full length" loading="lazy"></div><figcaption class="t"><b>C · Established and elegant</b><span>Around 60. Navy linen, silver hair. Polished and settled.</span></figcaption></figure>
+  </div>
+  
+</section>
 
 <section class="k-sec" id="building">
-  <p class="eyebrow">1 · The building</p>
-  <h2 class="k-h2">Your building, <em>on the real beach.</em></h2>
-  <p class="sub">Your own two renders, with the neighbours and the beach path exactly as you drew them. Only the light is warmer. Tap a picture to see your render.</p>
-  <div class="two tall">
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/beach-ef5b808f.jpg" alt="From the beach at sunrise" loading="lazy"><img class="b" src="img/beach-render-45b98360.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Sunrise · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>From the beach</b><span>Where the film begins</span></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/street-fb7cd4af.jpg" alt="From Hedges Avenue" loading="lazy"><img class="b" src="img/street-render-9ad60e39.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Sunrise · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>From Hedges Avenue</b><span>The arrival</span></figcaption></figure>
-  </div>
-</section>
-
-<section class="k-sec" id="people">
-  <p class="eyebrow">2 · The people</p>
-  <h2 class="k-h2">Pick the couple <em>who lives here.</em></h2>
-  <p class="sub">Three directions for the buyer we show. The same two faces stay through the whole film. Our pick is first.</p>
-  <div class="three">
-    <figure class="card person"><span class="badge">Our pick</span><div class="pair"><img src="img/couple-A-516dd776.jpg" alt="Couple A, Quiet luxury" loading="lazy"><img src="img/couple-A-full-3c28bb95.jpg" alt="Couple A, full length" loading="lazy"></div><figcaption class="t"><b>A · Quiet luxury</b><span>About 50. Soft knits and silk, calm and close. Fits the mature, elegant buyer you described.</span></figcaption></figure>
-    <figure class="card person"><div class="pair"><img src="img/couple-B-53501863.jpg" alt="Couple B, Relaxed coastal" loading="lazy"><img src="img/couple-B-full-c886dced.jpg" alt="Couple B, full length" loading="lazy"></div><figcaption class="t"><b>B · Relaxed coastal</b><span>Early to mid 40s. White tee and linen, easy laughter on the sand.</span></figcaption></figure>
-    <figure class="card person"><div class="pair"><img src="img/couple-C-139d004d.jpg" alt="Couple C, Established and elegant" loading="lazy"><img src="img/couple-C-full-4f91135d.jpg" alt="Couple C, full length" loading="lazy"></div><figcaption class="t"><b>C · Established and elegant</b><span>About 60. Navy linen and silver hair, beachfront living at its most refined.</span></figcaption></figure>
+  <p class="eyebrow">2 · The building</p>
+  <h2 class="k-h2">Your renders, <em>in morning light.</em></h2>
+  <p class="sub">Your own two building renders. Same building, neighbours and beach path, warmer sunrise light, people and cars taken out.</p>
+  <div class="pair">
+    <figure class="card tallc"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/bld-beach.jpg" alt="From the beach" loading="lazy"><img class="b" src="img/bld-beach-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>From the beach</b><span>Sunrise on the sand</span></figcaption></figure>
+    <figure class="card tallc"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/bld-street.jpg" alt="From Hedges Avenue" loading="lazy"><img class="b" src="img/bld-street-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>From Hedges Avenue</b><span>The arrival</span></figcaption></figure>
   </div>
 </section>
 
 <section class="k-sec" id="rooms">
   <p class="eyebrow">3 · The rooms</p>
-  <h2 class="k-h2">The ground floor, <em>in sunrise light.</em></h2>
-  <p class="sub">Your renders are the truth for every room and finish. We only add the light, the movement and the people. Tap any room to see your render.</p>
-  <div class="grid3 five">
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/room1-3f57fd1d.jpg" alt="Kitchen and dining" loading="lazy"><img class="b" src="img/room1-render-8a31448a.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Film look · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Kitchen and dining</b><span>Stone island, timber and the morning sun</span></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/room2-8b0ed025.jpg" alt="Main bedroom" loading="lazy"><img class="b" src="img/room2-render-aab9b677.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Film look · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Main bedroom</b><span>Opens straight out to the terrace</span></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/room3-f4619c8c.jpg" alt="Front entrance" loading="lazy"><img class="b" src="img/room3-render-a84530cc.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Film look · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Front entrance</b><span>The curved wall and the first light inside</span></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/room4-6b975136.jpg" alt="Main ensuite" loading="lazy"><img class="b" src="img/room4-render-6804a7ff.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Film look · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Main ensuite</b><span>Stone, glass and soft daylight</span></figcaption></figure>
-    <figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Tap to see your render"><img src="img/room5-c54152a8.jpg" alt="Walk-in robe" loading="lazy"><img class="b" src="img/room5-render-53c685eb.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Film look · tap</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Walk-in robe</b><span>A slow reveal, true to your finishes</span></figcaption></figure>
+  <h2 class="k-h2">The ground floor home, <em>room by room.</em></h2>
+  <p class="sub">Only this ground floor home. Layout, furniture and finishes stay exactly as you designed them. We only change the light.</p>
+  <p class="hint swipe">Swipe sideways. Tap any picture to see your render.</p>
+  <div class="strip g4">
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-living.jpg" alt="Living, out to the terrace" loading="lazy"><img class="b" src="img/room-living-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Living, out to the terrace</b><span>Fireplace, dining and the sea</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-kitchen.jpg" alt="Kitchen and dining" loading="lazy"><img class="b" src="img/room-kitchen-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Kitchen and dining</b><span>Stone island, timber joinery</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-pool.jpg" alt="Pool and alfresco" loading="lazy"><img class="b" src="img/room-pool-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Pool and alfresco</b><span>Your own pool on the sand</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-bedroom.jpg" alt="Main bedroom" loading="lazy"><img class="b" src="img/room-bedroom-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Main bedroom</b><span>Opens to the terrace</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-entrance.jpg" alt="Front entrance" loading="lazy"><img class="b" src="img/room-entrance-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Front entrance</b><span>The first step inside</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-ensuite.jpg" alt="Ensuite" loading="lazy"><img class="b" src="img/room-ensuite-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Ensuite</b><span>Stone, bath and morning light</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/room-robe.jpg" alt="Walk-in robe" loading="lazy"><img class="b" src="img/room-robe-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Walk-in robe</b><span>A quiet detail</span></figcaption></figure>
   </div>
 </section>
 
+<section class="k-sec" id="athome">
+  <p class="eyebrow">4 · At home</p>
+  <h2 class="k-h2">The couple, <em>at home.</em></h2>
+  <p class="sub">A first feel of the couple in your real ground floor rooms. Tap a picture to see your render of the same room. The final scenes are made after you pick the couple.</p>
+  <div class="strip scenes"><figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/frame-1.jpg" alt="Morning coffee, living room" loading="lazy"><img class="b" src="img/room-living-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Morning coffee, living room</b><span>By the fireplace, sun across the floor</span></figcaption></figure>
+<figure class="card"><div class="cmp" data-cmp tabindex="0" role="button" aria-label="Show your render"><img src="img/frame-2.jpg" alt="Coffee at the kitchen island" loading="lazy"><img class="b" src="img/room-kitchen-r.jpg" alt="Your render" loading="lazy"><span class="lab"><span class="n">Tap for your render</span><span class="o">Your render</span></span></div><figcaption class="t"><b>Coffee at the kitchen island</b><span>Hands on the stone, sea beyond</span></figcaption></figure>
+</div>
+</section>
+
 <section class="k-sec" id="films">
-  <p class="eyebrow">4 · The films</p>
-  <h2 class="k-h2">One morning, <em>told three ways.</em></h2>
-  <p class="sub">Every picture above becomes a moving shot. Pick a tab to see what each piece does.</p>
+  <p class="eyebrow">5 · What we make</p>
+  <h2 class="k-h2">One morning, <em>told four ways.</em></h2>
+  <p class="sub">Everything you ordered, from the same sunrise look.</p>
   <div class="k-seg" role="radiogroup" aria-label="Pick a piece" style="margin-top:18px">
-    <label><input type="radio" name="film" value="main" checked>90 s film</label>
+    <label><input type="radio" name="film" value="main" checked>Main film</label>
     <label><input type="radio" name="film" value="reels">4 reels</label>
     <label><input type="radio" name="film" value="cards">Postcards</label>
   </div>
   <div class="pane on" id="main">
-    <p class="film-line"><b>First Light</b> · 90 s, landscape. From the sea at sunrise, up the sand, through the home and back out to the beach.</p>
+    <p class="film-line"><b>First Light</b> · 90 seconds, landscape, for realestate.com.au. One beachfront morning, from the sea into the home and back out to the sand.</p>
     <ol class="beats">
-      <li><b>The beach</b><span>Sunrise over the water, gliding up the sand to the building</span></li>
-      <li><b>The arrival</b><span>A slow rise on the Hedges Avenue side</span></li>
-      <li><b>Through the front door</b><span>Into the light of the entrance</span></li>
-      <li><b>Living out to the terrace</b><span>Light moving across the floor, out to the ocean</span></li>
-      <li><b>The kitchen</b><span>Morning coffee on the stone island</span></li>
-      <li><b>The pool</b><span>Along the pool edge to the sea</span></li>
-      <li><b>The main suite</b><span>Sheer curtains, the ensuite, the robe</span></li>
-      <li><b>Back to the beach</b><span>Rising away over the sand, then the end card</span></li>
+      <li><span class="num">1</span><div>The sea at first light<span class="s">The hook, opening on the water</span></div></li>
+      <li><span class="num">2</span><div>Up the sand to the building<span class="s">Slow push in from the beach</span></div></li>
+      <li><span class="num">3</span><div>The arrival on Hedges Avenue<span class="s">A slow rise up the street front</span></div></li>
+      <li><span class="num">4</span><div>Through the front door<span class="s">Into the light</span></div></li>
+      <li><span class="num">5</span><div>Living room, sun across the floor<span class="s">The couple's quiet morning</span></div></li>
+      <li><span class="num">6</span><div>Coffee at the kitchen island<span class="s">Hands on the stone</span></div></li>
+      <li><span class="num">7</span><div>Main bedroom, curtains in the breeze<span class="s">Out to the terrace</span></div></li>
+      <li><span class="num">8</span><div>Ensuite and robe details<span class="s">Stone, fittings, light</span></div></li>
+      <li><span class="num">9</span><div>The pool, out to the ocean<span class="s">Your own pool on the sand</span></div></li>
+      <li><span class="num">10</span><div>Back out over the beach<span class="s">Kollosche opening and agent details at the end</span></div></li>
     </ol>
   </div>
   <div class="pane" id="reels">
-    <p class="film-line"><b>4 reels</b> · vertical, made from the same shots.</p>
+    <p class="film-line">Four vertical reels for Instagram and Facebook, each in square and portrait.</p>
     <ol class="beats">
-      <li><b>A day in the life</b><span>Morning coffee, friends over, cheers in the pool at golden hour</span></li>
-      <li><b>The finer details</b><span>Stone, fittings and light moving on the walls</span></li>
-      <li><b>Walkthrough</b><span>Front door to the sand in one flow</span></li>
-      <li><b>From the ocean in</b><span>Surf at sunrise, up the beach, glide into the home</span></li>
+      <li><span class="num">1</span><div>A day in the life<span class="s">Morning coffee, friends over, cheers in the pool at golden hour</span></div></li>
+      <li><span class="num">2</span><div>The finer details<span class="s">Stone, fittings and finishes, light moving on the walls</span></div></li>
+      <li><span class="num">3</span><div>The walkthrough<span class="s">Front door to the sand in one smooth flow</span></div></li>
+      <li><span class="num">4</span><div>From the ocean in<span class="s">Starts in the surf at sunrise, rises up the beach, glides into the home</span></div></li>
     </ol>
   </div>
   <div class="pane" id="cards">
-    <p class="film-line"><b>4 postcard sets</b> · your best rooms as gently moving pictures, in square and portrait, ready to post.</p>
+    <p class="film-line">Every best clip as its own short piece, plus 4 ready-made postcard sets for your carousels. Ready to post.</p>
   </div>
+</section>
 
-  <h3 class="h3">Which story <em>leads?</em></h3>
-  <div class="three stories">
-    <div class="story k-glass"><span class="badge">Our pick</span><p class="e">🌅</p><b>First Light</b><p>One sunrise morning. Light reaches the sand, the home wakes up, a quiet couple moment, the pool glows, we leave on the beach.</p></div>
-    <div class="story k-glass"><p class="e">🥂</p><b>Cheers in the Pool</b><p>Friends arrive, the built-in bar is the hero, glasses up in the pool at golden hour.</p></div>
-    <div class="story k-glass"><p class="e">🌊</p><b>The Sea Comes Home</b><p>Our idea for a hook: start under the ocean, rise to an empty beach, wet sand to the garden gate, over the pool and in through the glass.</p></div>
+<section class="k-sec" id="story">
+  <p class="eyebrow">6 · The story</p>
+  <h2 class="k-h2">Which story <em>leads?</em></h2>
+  <p class="sub">All three use the same sunrise look and your approved views. Our pick is first.</p>
+  <div class="ideas">
+    <div class="idea k-glass"><span class="k-badge">Our pick</span><h3>First Light</h3><p>One sunrise morning. Light reaches the sand, the home wakes up, a quiet moment for the couple, the pool glows, and we leave on the beach.</p></div>
+    <div class="idea k-glass"><h3>Cheers in the Pool</h3><p>Friends arrive, the outdoor bar comes alive, glasses up in the pool at golden hour.</p></div>
+    <div class="idea k-glass"><h3>The Sea Comes Home</h3><p>Our idea for the ocean reel: it starts under the waves, rises up an empty beach, over the pool and in through the glass.</p></div>
+  </div>
+</section>
+
+<section class="k-sec" id="need">
+  <p class="eyebrow">7 · From you</p>
+  <h2 class="k-h2">Four things <em>only you have.</em></h2>
+  <p class="sub">We keep working while these come in.</p>
+  <div class="needs">
+    <div class="need k-glass"><b>Agent name and details</b><span>For the end card, exactly as you want them written.</span></div>
+    <div class="need k-glass"><b>Finishes list</b><span>So every surface matches your schedule.</span></div>
+    <div class="need k-glass"><b>Drone views shot for the renders</b><span>So the view out every window is true.</span></div>
+    <div class="need k-glass"><b>Your Oceanside beach shot</b><span>The one with something playing on the sand and the building behind. Was it a dog? Send it if you have it.</span></div>
   </div>
 </section>
 
 <section class="k-sec" id="answers">
-  <p class="eyebrow">5 · Your answers</p>
-  <h2 class="k-h2">5 quick <em>questions.</em></h2>
+  <p class="eyebrow">8 · Your answers</p>
+  <h2 class="k-h2">6 quick <em>questions.</em></h2>
   <p class="sub">One tap each. Then send them to us in one go.</p>
+
   <div class="q k-glass" data-qid="q1">
-    <h3>The couple</h3>
-    <p>Which couple lives here?</p>
-    <div class="opts"><button class="opt" type="button" data-q="q1" data-v="A, quiet luxury">A, quiet luxury</button><button class="opt" type="button" data-q="q1" data-v="B, relaxed coastal">B, relaxed coastal</button><button class="opt" type="button" data-q="q1" data-v="C, established and elegant">C, established and elegant</button><button class="opt" type="button" data-q="q1" data-v="Show me others">Show me others</button></div>
-    <textarea data-c="q1" placeholder="Anything to change? (optional)"></textarea>
+    <h3>Which couple?</h3>
+    <p>The same two faces go through everything.</p>
+    <div class="opts"><button class="opt" type="button" data-q="q1" data-v="A, quiet luxury">A (our pick)</button><button class="opt" type="button" data-q="q1" data-v="B, coastal and relaxed">B</button><button class="opt" type="button" data-q="q1" data-v="C, established and elegant">C</button><button class="opt" type="button" data-q="q1" data-v="None of these">None of these</button></div>
+    <textarea data-c="q1" placeholder="Anything about the couple? (optional)"></textarea>
   </div>
+
   <div class="q k-glass" data-qid="q2">
-    <h3>The building and rooms</h3>
-    <p>True to your plans and renders?</p>
+    <h3>The home: true to your design?</h3>
+    <p>The building and the ground floor rooms shown above.</p>
     <div class="opts"><button class="opt" type="button" data-q="q2" data-v="Yes, all correct">Yes, all correct</button><button class="opt" type="button" data-q="q2" data-v="Something to fix">Something to fix</button></div>
     <textarea data-c="q2" placeholder="What should we fix? (optional)"></textarea>
   </div>
+
   <div class="q k-glass" data-qid="q3">
-    <h3>The look</h3>
-    <p>Happy with the warm sunrise light?</p>
+    <h3>The look: soft sunrise light?</h3>
+    <p>This look goes on the film, every reel and the postcards.</p>
     <div class="opts"><button class="opt" type="button" data-q="q3" data-v="Yes, love it">Yes, love it</button><button class="opt" type="button" data-q="q3" data-v="Change something">Change something</button></div>
     <textarea data-c="q3" placeholder="Anything to change? (optional)"></textarea>
   </div>
+
   <div class="q k-glass" data-qid="q4">
-    <h3>The story</h3>
-    <p>Which one leads?</p>
-    <div class="opts"><button class="opt" type="button" data-q="q4" data-v="First Light">First Light</button><button class="opt" type="button" data-q="q4" data-v="Cheers in the Pool">Cheers in the Pool</button><button class="opt" type="button" data-q="q4" data-v="The Sea Comes Home">The Sea Comes Home</button></div>
-    <textarea data-c="q4" placeholder="Anything to change? (optional)"></textarea>
+    <h3>Which story leads?</h3>
+    <div class="opts"><button class="opt" type="button" data-q="q4" data-v="First Light">First Light (our pick)</button><button class="opt" type="button" data-q="q4" data-v="Cheers in the Pool">Cheers in the Pool</button><button class="opt" type="button" data-q="q4" data-v="The Sea Comes Home">The Sea Comes Home</button></div>
   </div>
+
+  <div class="q k-glass" data-qid="q6">
+    <h3>Friends in the pool</h3>
+    <p>The cheers-in-the-pool moment.</p>
+    <div class="opts"><button class="opt" type="button" data-q="q6" data-v="Adults only">Adults only</button><button class="opt" type="button" data-q="q6" data-v="Kids too">Kids too</button></div>
+  </div>
+
   <div class="q k-glass" data-qid="q5">
-    <h3>A few things only you have</h3>
-    <ul class="need">
-      <li>🪪 The agent's name and details for the end card</li>
-      <li>🍷 The marble wine cellar: part of this home, or upstairs?</li>
-      <li>🐕 The beach shot you mentioned, like your Oceanside one: was that a dog playing on the sand?</li>
-      <li>👧 The pool moment: just adults, or kids in the water too?</li>
-      <li>🎨 The finishes list, and any drone views shot for the renders</li>
-      <li>🎬 The reference films you liked on our call</li>
-    </ul>
-    <textarea data-c="q5" placeholder="Write them here, or send them in our chat (optional)"></textarea>
+    <h3>The wine cellar, and anything else?</h3>
+    <p>Is the marble wine cellar part of this home? Plus anything we missed.</p>
+    <div class="opts"><button class="opt" type="button" data-q="q5" data-v="Wine cellar is in this home">Yes, include it</button><button class="opt" type="button" data-q="q5" data-v="Leave the wine cellar out">Leave it out</button></div>
+    <textarea data-c="q5" placeholder="Agent details, or anything else (optional)"></textarea>
   </div>
 
   <div class="send">
@@ -273,50 +201,46 @@ footer{padding-top:72px}
 
   <div class="next k-glass">
     <b>What happens next</b><br>
-    Your picks lock the couple and the look. We visit the site at sunrise for the real beach and street. Then you get the first cut with music, and two rounds of changes on each piece.
+    Your pick locks the couple. We visit the site at sunrise for the true view, then make the scenes, show you the first cut with music, and you get two rounds of changes on every piece.
   </div>
 </section>
+
+
 
 <footer>
   <img src="img/aurian-logo-black.png" alt="Aurian Haus">
   <p>A private preview made for Kollosche and 111 Hedges Avenue.</p>
 </footer>
 </div>
+
 <script src="kit.js"></script>
 <script>
-
 (function(){
 "use strict";
 var D=document,$$=function(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))};
 $$("[data-cmp]").forEach(function(c){c.addEventListener("click",function(){c.classList.toggle("show")});c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();c.classList.toggle("show")}})});
-$$('input[name="film"]').forEach(function(r){r.addEventListener("change",function(){
-  $$("#films .pane").forEach(function(p){p.classList.toggle("on",p.id===r.value)});
-})});
-if("IntersectionObserver" in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();p&&p.catch&&p.catch(function(){})}else v.pause()})},{threshold:.5});
-  $$("video").forEach(function(v){io.observe(v)});
-}
-var KEY="h111-first-light-answers",A={};
+$$('input[name="film"]').forEach(function(r){r.addEventListener("change",function(){$$(".pane").forEach(function(p){p.classList.toggle("on",p.id===r.value)})})});
+var KEY="cd-111-hedges-v3-client",A={};
 try{A=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){A={}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}}
 function paint(){
   $$(".opt").forEach(function(b){var q=b.getAttribute("data-q");b.classList.toggle("sel",!!A[q]&&A[q].a===b.getAttribute("data-v"))});
   $$("textarea[data-c]").forEach(function(t){var q=t.getAttribute("data-c");if(A[q]&&A[q].c&&D.activeElement!==t)t.value=A[q].c});
 }
-$$(".opt").forEach(function(b){b.addEventListener("click",function(){var q=b.getAttribute("data-q");A[q]=A[q]||{};A[q].a=b.getAttribute("data-v");save();paint()})});
-$$("textarea[data-c]").forEach(function(t){t.addEventListener("input",function(){var q=t.getAttribute("data-c");A[q]=A[q]||{};A[q].c=t.value;save()})});
-paint();
+$$(".opt").forEach(function(b){b.addEventListener("click",function(){var q=b.getAttribute("data-q");A[q]=A[q]||{};A[q].a=b.getAttribute("data-v");A[q].at=new Date().toISOString();save();paint()})});
+$$("textarea[data-c]").forEach(function(t){var tm;t.addEventListener("input",function(){var q=t.getAttribute("data-c");clearTimeout(tm);tm=setTimeout(function(){A[q]=A[q]||{};A[q].c=t.value;A[q].at=new Date().toISOString();save()},400)})});
+paint();setTimeout(paint,1500);
+function toast(m){var t=D.createElement("div");t.className="toast";t.textContent=m;D.body.appendChild(t);requestAnimationFrame(function(){t.classList.add("on")});setTimeout(function(){t.classList.remove("on");setTimeout(function(){t.remove()},500)},2600)}
 D.getElementById("sendBtn").addEventListener("click",function(){
   var lines=["111 Hedges, first light: our answers"];
-  $$(".q").forEach(function(q){var id=q.getAttribute("data-qid"),h=q.querySelector("h3").textContent,a=A[id]||{};
-    lines.push("");lines.push(h);if(id!=="q5")lines.push("→ "+(a.a||"(no answer yet)"));if(a.c)lines.push(a.c);else if(id==="q5")lines.push("→ nothing yet")});
+  $$("#answers .q").forEach(function(q){var id=q.getAttribute("data-qid"),h=q.querySelector("h3").textContent,a=A[id]||{};
+    lines.push("");lines.push(h);lines.push("→ "+(a.a||"(no answer yet)"));if(a.c)lines.push(a.c)});
   var txt=lines.join("\n");
-  if(navigator.share&&matchMedia("(max-width:760px)").matches){navigator.share({text:txt}).catch(function(){window.K&&K.copy?K.copy(txt):prompt("Copy your answers:",txt)})}
-  else if(window.K&&K.copy){K.copy(txt)}
+  if(navigator.share&&matchMedia("(max-width:760px)").matches){navigator.share({text:txt}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){toast("Copied, paste it into our chat")},function(){prompt("Copy your answers:",txt)})}
   else prompt("Copy your answers:",txt);
 });
 })();
-
 </script>
 </body>
 </html>
