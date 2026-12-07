@@ -91,7 +91,8 @@ footer{padding-top:72px}
 .three{display:grid;gap:16px;margin-top:24px}
 @media(min-width:760px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .person{position:relative}
-.person img{aspect-ratio:4/5!important;object-fit:cover;object-position:center 30%}
+.person .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--k-e4)}.person .pair.one{grid-template-columns:1fr}
+.person img{aspect-ratio:3/5!important;object-fit:cover;object-position:center 25%}.person .pair.one img{aspect-ratio:4/5!important}
 .badge{position:absolute;z-index:2;top:12px;left:12px;padding:5px 12px;border-radius:999px;background:var(--k-accent);color:var(--k-on-accent);font-size:15px;font-weight:700}
 .story{position:relative;padding:22px 22px 20px}
 .story .badge{position:static;display:inline-block;margin-bottom:8px}
@@ -162,9 +163,9 @@ footer{padding-top:72px}
   <h2 class="k-h2">Pick the couple <em>who lives here.</em></h2>
   <p class="sub">Three directions for the buyer we show. The same two faces stay through the whole film. Our pick is first.</p>
   <div class="three">
-    <figure class="card person"><span class="badge">Our pick</span><img src="img/couple-A-516dd776.jpg" alt="Couple A, Quiet luxury" loading="lazy"><figcaption class="t"><b>A · Quiet luxury</b><span>About 50. Soft knits and silk, calm and close. Fits the mature, elegant buyer you described.</span></figcaption></figure>
-    <figure class="card person"><img src="img/couple-B-53501863.jpg" alt="Couple B, Relaxed coastal" loading="lazy"><figcaption class="t"><b>B · Relaxed coastal</b><span>Early to mid 40s. White tee and linen, easy laughter on the sand.</span></figcaption></figure>
-    <figure class="card person"><img src="img/couple-C-139d004d.jpg" alt="Couple C, Established and elegant" loading="lazy"><figcaption class="t"><b>C · Established and elegant</b><span>About 60. Navy linen and silver hair, beachfront living at its most refined.</span></figcaption></figure>
+    <figure class="card person"><span class="badge">Our pick</span><div class="pair"><img src="img/couple-A-516dd776.jpg" alt="Couple A, Quiet luxury" loading="lazy"><img src="img/couple-A-full-3c28bb95.jpg" alt="Couple A, full length" loading="lazy"></div><figcaption class="t"><b>A · Quiet luxury</b><span>About 50. Soft knits and silk, calm and close. Fits the mature, elegant buyer you described.</span></figcaption></figure>
+    <figure class="card person"><div class="pair"><img src="img/couple-B-53501863.jpg" alt="Couple B, Relaxed coastal" loading="lazy"><img src="img/couple-B-full-c886dced.jpg" alt="Couple B, full length" loading="lazy"></div><figcaption class="t"><b>B · Relaxed coastal</b><span>Early to mid 40s. White tee and linen, easy laughter on the sand.</span></figcaption></figure>
+    <figure class="card person"><div class="pair"><img src="img/couple-C-139d004d.jpg" alt="Couple C, Established and elegant" loading="lazy"><img src="img/couple-C-full-4f91135d.jpg" alt="Couple C, full length" loading="lazy"></div><figcaption class="t"><b>C · Established and elegant</b><span>About 60. Navy linen and silver hair, beachfront living at its most refined.</span></figcaption></figure>
   </div>
 </section>
 
@@ -257,6 +258,8 @@ footer{padding-top:72px}
     <ul class="need">
       <li>🪪 The agent's name and details for the end card</li>
       <li>🍷 The marble wine cellar: part of this home, or upstairs?</li>
+      <li>🐕 The beach shot you mentioned, like your Oceanside one: was that a dog playing on the sand?</li>
+      <li>👧 The pool moment: just adults, or kids in the water too?</li>
       <li>🎨 The finishes list, and any drone views shot for the renders</li>
       <li>🎬 The reference films you liked on our call</li>
     </ul>
@@ -270,7 +273,7 @@ footer{padding-top:72px}
 
   <div class="next k-glass">
     <b>What happens next</b><br>
-    Your picks lock the couple and the look. Then you get the first cut with music, and two rounds of changes on each piece.
+    Your picks lock the couple and the look. We visit the site at sunrise for the real beach and street. Then you get the first cut with music, and two rounds of changes on each piece.
   </div>
 </section>
 
