@@ -11,17 +11,18 @@
 <link rel="icon" type="image/png" href="img/aurian-favicon.png">
 <link rel="stylesheet" href="kit.css">
 <link rel="stylesheet" href="aurian-kit.css?v=1b">
+<link rel="stylesheet" href="parts.css?v=1">
 <style>
 .hero2{padding:30px 0 4px}
 .hero2 .k-h1{margin:10px 0 10px}
 .team{background:#EFE5D0;border:1px solid #D3C39C;border-radius:16px;padding:12px 16px;font-size:16px;color:#4A453D;margin:14px 0 0}
-.cgrid{display:grid;gap:14px;margin-top:14px}
-@media(min-width:700px){.cgrid{grid-template-columns:repeat(2,1fr)}}
-.cc .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}
-.cc .pair img{aspect-ratio:auto;height:auto;object-fit:cover}
+@media(min-width:900px){.hero2,#people,#short1,#short2,#answers,.k-wrap>footer{max-width:780px;margin-left:auto;margin-right:auto}}
+.cgrid{margin-top:14px}
+.cc .pair{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .cc.cB{margin-top:14px}
 .cc{background:#FFFAF2;border:1px solid #E5DAC2;border-radius:20px;padding:10px;position:relative;margin:0}
-.cc img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
+.cc .k-media{border-radius:12px}
+.cc .tag+.pair{margin-top:0}
 .cc h3{font-family:var(--k-head,'Cormorant Garamond',serif);font-weight:500;font-size:26px;margin:10px 4px 0}
 .cc p{margin:0 4px 4px;color:#4A453D;font-size:17px}
 .tag{position:absolute;top:18px;left:18px;background:#C9A66B;color:#1A1A1A;font-size:15px;font-weight:600;border-radius:999px;padding:3px 12px;z-index:2}
@@ -43,6 +44,8 @@ details.mom[open] summary::after{content:" \2212"}
 .mom li{counter-increment:b;display:grid;grid-template-columns:30px 1fr;gap:8px;padding:7px 0;font-size:18px;border-top:1px solid #EFE5D0}
 .mom li::before{content:counter(b);font-family:var(--k-head,'Cormorant Garamond',serif);font-size:26px;line-height:1;color:#694816}
 .q h3{font-size:20px}
+.q{padding:0;margin:22px 0 0}
+.k-wrap>footer{text-align:left}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1A1A1A;color:#FFFAF2;padding:10px 18px;border-radius:999px;opacity:0;transition:opacity .23s}
 .toast.on{opacity:1}
 </style>
@@ -61,9 +64,9 @@ details.mom[open] summary::after{content:" \2212"}
   <h2 class="k-h2">Our pick is <em>couple B.</em></h2>
   <p class="sub">The look is locked. Tell us if you would rather one of the others.</p>
   <figure class="cc cB" data-couple="B"><span class="tag">Our pick</span>
-    <div class="pair"><img src="img/char-B-full.jpg" width="880" height="1184" alt="Our pick, full length, walking arm in arm at golden hour"><img src="img/char-B-close.jpg" width="912" height="1152" alt="Our pick, close, laughing on the sand path"></div>
+    <div class="pair k-eq k-eq-tight"><div class="k-media k-ar-45"><img src="img/char-B-full.jpg" width="880" height="1184" alt="Our pick, full length, walking arm in arm at golden hour"></div><div class="k-media k-ar-45"><img src="img/char-B-close.jpg" width="912" height="1152" alt="Our pick, close, laughing on the sand path"></div></div>
     <h3>B · Coastal and relaxed</h3><p>Early 40s. White and sand.</p></figure>
-  <div class="cgrid"><figure class="cc" data-couple="A"><img src="img/A-2.jpg" alt="Couple A on the dune path, home behind" loading="lazy"><h3>A · Quiet luxury</h3><p>Around 50. Soft knits, linen.</p></figure><figure class="cc" data-couple="C"><img src="img/cpl-C-1b.jpg" alt="Couple C strolling the beach" loading="lazy"><h3>C · Established and elegant</h3><p>A little older. Silver hair, navy.</p></figure></div>
+  <div class="cgrid k-eq k-eq-2"><figure class="cc k-eqc" data-couple="A"><div class="k-media" style="--ar:3/2"><img src="img/A-2.jpg" alt="Couple A on the dune path, home behind" loading="lazy" width="1600" height="1067"></div><div class="k-eqc-body"><h3>A · Quiet luxury</h3><p>Around 50. Soft knits, linen.</p></div></figure><figure class="cc k-eqc" data-couple="C"><div class="k-media" style="--ar:3/2"><img src="img/cpl-C-1b.jpg" alt="Couple C strolling the beach" loading="lazy"></div><div class="k-eqc-body"><h3>C · Established and elegant</h3><p>A little older. Silver hair, navy.</p></div></figure></div>
 </section>
 <section class="k-sec" id="short1">
   <p class="eyebrow">Short 1</p>
@@ -101,6 +104,7 @@ details.mom[open] summary::after{content:" \2212"}
 <footer class="k-sec" style="padding-top:20px"><p class="sub">A private preview of 111 Hedges Avenue by Aurian Haus. Early looks, not final frames.</p></footer>
 </div>
 <script src="kit.js"></script>
+<script src="parts.js?v=1"></script>
 <script>
 (function(){var D=document,K="ah-111-presentation-9dec",A={};try{A=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(A))}catch(e){}}
